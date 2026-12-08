@@ -4,6 +4,7 @@
 - [ ] Learn about [GitHub Pages](https://skills.github.com/#first-day-on-github).
 - [ ] Convert my first blog post into an actual webpage.
 ## Review
+Today I learned an ffmpeg command to invert colors and adjust the video.
+
 ```bash
 ffmpeg -i input.mp4 -vf negate,hue=h=180,eq=contrast=1.2:saturation=1.1 output.mp4
-```
